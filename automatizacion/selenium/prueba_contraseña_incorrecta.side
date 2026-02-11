@@ -1,0 +1,140 @@
+{
+  "id": "71969849-83b3-4026-8767-01c56e793fcd",
+  "version": "2.0",
+  "name": "prueba_contraseña_incorrecta_buggy",
+  "url": "https://buggy.justtestit.org",
+  "tests": [{
+    "id": "70e73e59-202d-42e3-b396-aea040f2ea1d",
+    "name": "prueba_contraseña_incorrecta",
+    "commands": [{
+      "id": "ef69b702-c65c-4d2f-b98f-5216d0a257e3",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "33a7631f-a68c-41dd-a14a-ebf6ac4050b6",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1382x744",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ee28f1ef-d04f-4762-a918-9b934979d19c",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Register",
+      "targets": [
+        ["linkText=Register", "linkText"],
+        ["css=.btn-success-outline", "css:finder"],
+        ["xpath=//a[contains(text(),'Register')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '/register')]", "xpath:href"],
+        ["xpath=//form/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Register')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9d783b63-bd3b-425a-9504-d2ed523cd2ba",
+      "comment": "",
+      "command": "click",
+      "target": "id=username",
+      "targets": [
+        ["id=username", "id"],
+        ["name=username", "name"],
+        ["css=#username", "css:finder"],
+        ["xpath=//input[@id='username']", "xpath:attributes"],
+        ["xpath=//div/div/form/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bc40e56a-6851-4268-82fc-c260b893df88",
+      "comment": "",
+      "command": "type",
+      "target": "id=username",
+      "targets": [
+        ["id=username", "id"],
+        ["name=username", "name"],
+        ["css=#username", "css:finder"],
+        ["xpath=//input[@id='username']", "xpath:attributes"],
+        ["xpath=//div/div/form/div/input", "xpath:position"]
+      ],
+      "value": "inti_test_01"
+    }, {
+      "id": "7edbe1ab-ca63-4ae7-84c7-970b9254e7c9",
+      "comment": "",
+      "command": "type",
+      "target": "id=firstName",
+      "targets": [
+        ["id=firstName", "id"],
+        ["name=firstName", "name"],
+        ["css=#firstName", "css:finder"],
+        ["xpath=//input[@id='firstName']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "Inti"
+    }, {
+      "id": "7649738b-8cf9-47e6-bfd0-f8e99807f345",
+      "comment": "",
+      "command": "type",
+      "target": "id=lastName",
+      "targets": [
+        ["id=lastName", "id"],
+        ["name=lastName", "name"],
+        ["css=#lastName", "css:finder"],
+        ["xpath=//input[@id='lastName']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "Fernandez"
+    }, {
+      "id": "2cf65a31-504c-470e-b66e-fe75e4f3f8c9",
+      "comment": "",
+      "command": "type",
+      "target": "id=password",
+      "targets": [
+        ["id=password", "id"],
+        ["css=#password", "css:finder"],
+        ["xpath=//input[@id='password']", "xpath:attributes"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": "Inti2026*"
+    }, {
+      "id": "1273dbc5-4370-4327-a6f2-07a2e5f3df48",
+      "comment": "",
+      "command": "type",
+      "target": "id=confirmPassword",
+      "targets": [
+        ["id=confirmPassword", "id"],
+        ["name=confirmPassword", "name"],
+        ["css=#confirmPassword", "css:finder"],
+        ["xpath=//input[@id='confirmPassword']", "xpath:attributes"],
+        ["xpath=//div[5]/input", "xpath:position"]
+      ],
+      "value": "Inti2026**"
+    }, {
+      "id": "9e9e54a8-cc7b-4a06-ab54-c4a3367b82e2",
+      "comment": "",
+      "command": "pause",
+      "target": "2000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d30c2be9-1678-44d6-acea-32924125ff53",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#confirmPassword ~ .alert.alert-danger",
+      "targets": [],
+      "value": "Passwords do not match"
+    }]
+  }],
+  "suites": [{
+    "id": "7bff6cca-a48e-42a8-8a7c-37e7572ded39",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["70e73e59-202d-42e3-b396-aea040f2ea1d"]
+  }],
+  "urls": ["https://buggy.justtestit.org/"],
+  "plugins": []
+}
