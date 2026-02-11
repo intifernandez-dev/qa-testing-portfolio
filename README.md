@@ -80,10 +80,24 @@ Desarrollados sobre la aplicación [buggy.justtestit.org](https://buggy.justtest
 
 | ID | Nombre | Tipo | Descripción |
 |----|--------|------|-------------|
-| **TC-AUTO-001** | prueba_registro_usuario_buggy | Positivo | Registro exitoso de usuario con datos válidos |
+| **TC-AUTO-001** | prueba_registro_usuario | Positivo | Registro exitoso de usuario con datos válidos |
 | **TC-AUTO-002** | prueba_contraseña_incorrecta | Negativo | Registro con passwords que no coinciden |
 | **TC-AUTO-003** | prueba_usuario_incompleto | Negativo | Registro sin completar el campo username |
 | **TC-AUTO-004** | prueba_password_debil | Negativo | Registro con password que no cumple la política de seguridad |
+
+## 📸 Capturas de Pantalla
+
+### **TC-AUTO-001**
+![Prueba_registro_usuario](screenshots/img_prueba_registro_usuario.jpg)
+
+### **TC-AUTO-002**
+![Prueba_contraseña_incorrecta](screenshots/img_prueba_contraseña_incorrecta.jpg)
+
+### **TC-AUTO-003**
+![Prueba_usuario_incompleto](screenshots/img_prueba_usuario_incompleto.jpg)
+
+### **TC-AUTO-004**
+![Prueba_password_debil](screenshots/img_prueba_password_debil.jpg)
 
 ## 🛠️ Herramientas que Uso
 
