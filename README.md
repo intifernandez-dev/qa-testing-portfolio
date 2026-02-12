@@ -195,8 +195,6 @@ Este portfolio representa mi nivel actual como QA Junior. Los casos que verás s
 
 **Inti Fernandez**
 
-¿Buscas un QA Junior con ganas de aprender y crecer?
-
 - GitHub: [@intifernandez-dev](https://github.com/intifernandez-dev)
 - Email: intifernandez.dev@gmail.com
 
